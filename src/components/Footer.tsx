@@ -63,11 +63,11 @@ export default function Footer() {
             <div className="space-y-4">
               <div className="p-4 rounded-xl border border-white/6 bg-white/[0.02]">
                 <p className="text-xs text-white/25 mb-1 uppercase tracking-wide">Universidad</p>
-                <p className="text-sm text-white/70 font-medium">UMSA · Ingeniería de Sistemas</p>
+                <p className="text-sm text-white/70 font-medium">USFA · Ingeniería de Sistemas</p>
               </div>
               <div className="p-4 rounded-xl border border-white/6 bg-white/[0.02]">
                 <p className="text-xs text-white/25 mb-1 uppercase tracking-wide">Materia</p>
-                <p className="text-sm text-white/70 font-medium">Sistemas de Información Geográfica</p>
+                <p className="text-sm text-white/70 font-medium">Preparación y Evaluación de Proyectos</p>
               </div>
               <div className="flex gap-3 mt-2">
                 <a
@@ -98,7 +98,7 @@ export default function Footer() {
           className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-white/5"
         >
           <p className="text-xs text-white/25">
-            © 2025 ConectaLP · Proyecto universitario demostrativo. Datos ficticios para exposición.
+            © 2025 ConectaLP · Proyecto universitario USFA. Datos ficticios para exposición.
           </p>
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
